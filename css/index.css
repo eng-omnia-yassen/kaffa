@@ -318,7 +318,7 @@ nav{
 }
 #menu .content nav .nav .nav-link{
     color: #fff;
-
+    border-radius: 5px;
 }
 #menu .content nav .nav .nav-link.active{
     color: var(--bs-success);
@@ -419,7 +419,7 @@ nav{
     height: 100%;
 }
 .modal .modal-dialog .modal-content{
-    width: 600px;
+    width: 650px;
 }
 
 /* book section */
@@ -429,7 +429,7 @@ nav{
 }
 #book .content .box1{
     background-image: url("../images/Book_girl.png");
-    background-position: left center;
+    background-position: left bottom;
     background-size: contain;
     background-repeat: no-repeat;
 } 

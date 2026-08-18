@@ -43,7 +43,7 @@
     }
     /* title responsive */
     .title h2{
-        font-size: 25px;
+        font-size: 30px;
         font-weight:normal;
     }
     /* services section */
@@ -99,7 +99,7 @@
 @media (min-width: 577px) and (max-width: 1300px) {
     /* title responsive */
     .title h2{
-        font-size: 30px;
+        font-size: 35px;
     }
     /* services section */
     #services .container .content .image img{
